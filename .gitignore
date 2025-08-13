@@ -1,0 +1,12 @@
+# 環境變數檔案
+
+__pycache__/
+x/
+logs/
+
+*.env*
+*.log
+*.png
+*.jpg
+*.log
+*.pyc
